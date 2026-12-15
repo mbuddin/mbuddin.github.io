@@ -35,6 +35,19 @@ My current research investigates uncertainty-aware classification, statistical i
 
 Prior to joining Washington State University, I received my M.S. and B.Sc. degrees in Statistics from Shahjalal University of Science and Technology, Bangladesh.
 
+<div class="mt-3 mb-4">
+  <a href="{{ '/assets/pdf/Md_Borhan_Uddin_CV.pdf' | relative_url }}"
+     class="btn btn-outline-primary"
+     target="_blank" rel="noopener">
+    <i class="fas fa-file-pdf"></i> Academic CV
+  </a>
+  <a href="{{ '/assets/pdf/Md_Borhan_Uddin_Resume.pdf' | relative_url }}"
+     class="btn btn-outline-primary"
+     target="_blank" rel="noopener">
+    <i class="fas fa-file-pdf"></i> Professional Résumé
+  </a>
+</div>
+
 ### Research interests
 
 - Statistical Machine Learning
