@@ -13,19 +13,23 @@ description: >
   Ph.D. Student in Statistical Science at
   Washington State University.
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: statistics, reliable AI, uncertainty quantification, conformal prediction, machine learning, statistical decision theory.
-lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
-apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
+  © 2026 Md Borhan Uddin.
+  Powered by <a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a>
+  and <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a>.
+  Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a>.
 
-url: https://mbuddin.github.io # the base hostname & protocol for your site
-baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
-last_updated: false # set to true if you want to display last updated in the footer
-impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
-back_to_top: true # set to false to disable the back to top button
+keywords: Md Borhan Uddin, Borhan Uddin, Washington State University, Statistical Science, statistical machine learning, reliable AI, uncertainty quantification, conformal prediction, statistical decision theory, high-dimensional inference, multiple testing, algorithmic fairness
+
+lang: en
+icon: mbu-logo.png
+apple_touch_icon:
+
+url: https://mbuddin.github.io
+baseurl:
+last_updated: false
+impressum_path:
+back_to_top: true
+
 
 # -----------------------------------------------------------------------------
 # Theme
