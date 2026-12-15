@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Ph.D. Student in Statistical Science | <a href="https://wsu.edu/">Washington State University</a>
 
