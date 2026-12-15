@@ -1,8 +1,11 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2026-11-11
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+Appointed as **Student Representative to the Regional Advisory
+Board (RAB)** of the Western North American Region of the
+International Biometric Society (WNAR–IBS).
+
