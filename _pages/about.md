@@ -42,3 +42,13 @@ Prior to joining Washington State University, I received my M.S. and B.Sc. degre
 - Statistical Decision Theory and Reliable AI
 - High-Dimensional Inference and Multiple Testing
 - Algorithmic Fairness
+
+## Awards and Honors
+
+- **Conference Travel Award**, Statistics Beyond Euclid, University of California, Davis (2026). Supported by the National Science Foundation (NSF), American Statistical Association (ASA), and Institute of Mathematical Statistics (IMS).
+- **Third Place**, Three-Minute Thesis (3MT) Competition, College of Arts and Sciences, Washington State University (2026).
+- **Runner-up**, Three-Minute Thesis (3MT) Competition, Department of Mathematics and Statistics & ASA WSU Graduate Student Chapter (2025).
+- **Sidney G. Hacker Graduate Scholarship**, Washington State University (2023–2025).
+- **National Science and Technology Fellowship (NST)**, Government of Bangladesh (2022–2023).
+
+
