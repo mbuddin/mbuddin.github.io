@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /research/
-title: research
+title: Research
 description: Statistical Foundations of Reliable AI
 nav: true
 nav_order: 2
